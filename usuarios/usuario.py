@@ -23,3 +23,12 @@ class Usuario:
             if acao in permissoes_do_papel(papel):
                 return True
         return False
+                    # Devolve os dados da pessoa em um dicionário (sem a senha!)
+    def para_dicionario(self):
+        return {
+            "matricula": self.matricula,
+            "nome": self.nome,
+            "papeis": self.papeis,
+            "supervisor": self.supervisor,
+            "situacao": self.situacao,
+        }
