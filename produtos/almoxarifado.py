@@ -3,7 +3,7 @@ from produtos.produto import Produto
 
 
 class Almoxarifado:
-    def _init_(self, local):
+    def __init__(self, local):
         self.local = local
         self.produtos = []
 
