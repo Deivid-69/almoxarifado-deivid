@@ -23,8 +23,6 @@ def entrada(codigo: str, dados: QuantidadeEntrada, quem: UsuarioAtual):
 def saida(codigo: str, dados: QuantidadeEntrada, quem: UsuarioAtual):
     return servico.saida(quem, codigo, dados.quantidade)
 
-rotas.py
-1 KB
 # papeis.py — define os cargos e o que cada um pode fazer
 
 PERMISSOES = {
